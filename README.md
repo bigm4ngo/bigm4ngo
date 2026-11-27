@@ -18,18 +18,18 @@
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-241E2B?style=for-the-badge&logo=cplusplus&logoColor=FF9429)
-![Python](https://img.shields.io/badge/Python-241E2B?style=for-the-badge&logo=python&logoColor=FF9429)
-![TypeScript](https://img.shields.io/badge/TypeScript-241E2B?style=for-the-badge&logo=typescript&logoColor=FF9429)
-![JavaScript](https://img.shields.io/badge/JavaScript-241E2B?style=for-the-badge&logo=javascript&logoColor=FF9429)
-![Kotlin](https://img.shields.io/badge/Kotlin-241E2B?style=for-the-badge&logo=kotlin&logoColor=FF9429)
-![GDScript](https://img.shields.io/badge/GDScript-241E2B?style=for-the-badge&logo=godotengine&logoColor=FF9429)
-![HTML](https://img.shields.io/badge/HTML-241E2B?style=for-the-badge&logo=html5&logoColor=FF9429)
-![CSS](https://img.shields.io/badge/CSS-241E2B?style=for-the-badge&logo=css&logoColor=FF9429)
+<img src="./assets/badge-cpp.svg" alt="C++" />
+<img src="./assets/badge-python.svg" alt="Python" />
+<img src="./assets/badge-typescript.svg" alt="TypeScript" />
+<img src="./assets/badge-javascript.svg" alt="JavaScript" />
+<img src="./assets/badge-kotlin.svg" alt="Kotlin" />
+<img src="./assets/badge-gdscript.svg" alt="GDScript" />
+<img src="./assets/badge-html.svg" alt="HTML" />
+<img src="./assets/badge-css.svg" alt="CSS" />
 
-<br />
+<br /><br />
 
-![Windows](https://img.shields.io/badge/Windows-241E2B?style=for-the-badge&logo=windows11&logoColor=FF9429)
-![Linux](https://img.shields.io/badge/Linux-241E2B?style=for-the-badge&logo=linux&logoColor=FF9429)
+<img src="./assets/badge-windows.svg" alt="Windows" />
+<img src="./assets/badge-linux.svg" alt="Linux" />
 
 </div>

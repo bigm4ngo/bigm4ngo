@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="28" viewBox="0 0 110 28" role="img" aria-label="WINDOWS">
+  <title>WINDOWS</title>
+  <rect x="0.5" y="0.5" width="109" height="27" rx="4" fill="#241E2B" stroke="#FF9429" stroke-opacity="0.45" stroke-width="1" />
+  <g transform="translate(10, 6)">
+    <rect x="1.5" y="1.5" width="5.8" height="5.8" rx="0.6" fill="#FF9429" />
+    <rect x="8.7" y="1.5" width="5.8" height="5.8" rx="0.6" fill="#FF9429" />
+    <rect x="1.5" y="8.7" width="5.8" height="5.8" rx="0.6" fill="#FF9429" />
+    <rect x="8.7" y="8.7" width="5.8" height="5.8" rx="0.6" fill="#FF9429" />
+  </g>
+  <text x="71" y="18" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#FFF3DF">WINDOWS</text>
+</svg>

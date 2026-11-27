@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="28" viewBox="0 0 114 28" role="img" aria-label="GDSCRIPT">
+  <title>GDSCRIPT</title>
+  <rect x="0.5" y="0.5" width="113" height="27" rx="4" fill="#241E2B" stroke="#FF9429" stroke-opacity="0.45" stroke-width="1" />
+  <g transform="translate(10, 6)">
+    <path d="M3,4 L5,2 L6.5,3.5 H9.5 L11,2 L13,4 L12,6 V11 C12,13 10.2,14.5 8,14.5 C5.8,14.5 4,13 4,11 V6 Z" fill="#FF9429" />
+    <circle cx="6.2" cy="8.2" r="1.2" fill="#241E2B" />
+    <circle cx="9.8" cy="8.2" r="1.2" fill="#241E2B" />
+    <path d="M5.5,11.2 H10.5" stroke="#241E2B" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+  <text x="73" y="18" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#FFF3DF">GDSCRIPT</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="28" viewBox="0 0 92 28" role="img" aria-label="LINUX">
+  <title>LINUX</title>
+  <rect x="0.5" y="0.5" width="91" height="27" rx="4" fill="#241E2B" stroke="#FF9429" stroke-opacity="0.45" stroke-width="1" />
+  <g transform="translate(10, 6)">
+    <ellipse cx="8" cy="9.5" rx="4.6" ry="5" fill="#FF9429" />
+    <circle cx="8" cy="4.2" r="3" fill="#FF9429" />
+    <ellipse cx="8" cy="10.2" rx="2.6" ry="3.2" fill="#241E2B" />
+    <circle cx="6.9" cy="3.8" r="0.65" fill="#241E2B" />
+    <circle cx="9.1" cy="3.8" r="0.65" fill="#241E2B" />
+    <polygon points="6.8,5 9.2,5 8,6.3" fill="#FFB347" />
+  </g>
+  <text x="62" y="18" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#FFF3DF">LINUX</text>
+</svg>
