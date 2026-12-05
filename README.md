@@ -23,6 +23,7 @@
 <img src="./assets/badge-typescript.svg" alt="TypeScript" />
 <img src="./assets/badge-javascript.svg" alt="JavaScript" />
 <img src="./assets/badge-kotlin.svg" alt="Kotlin" />
+<img src="./assets/badge-go.svg" alt="Go" />
 <img src="./assets/badge-gdscript.svg" alt="GDScript" />
 <img src="./assets/badge-html.svg" alt="HTML" />
 <img src="./assets/badge-css.svg" alt="CSS" />
